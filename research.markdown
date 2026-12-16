@@ -41,6 +41,12 @@ NBER Working Paper 35280, June 2026
 
 ## Works in Progress
 
+#### [Labor Market Effects of Rural Broadband: Evidence from $40 Million in Randomized Subsidies](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7830198)
+
+SSRN Working Paper, December 2026
+
+*Abstract*: Government investment in information technology like broadband is often justified on grounds of labor augmentation: regions lacking access to broadband "cannot connect to the digital economy and the opportunities...it provides" (FCC 2020). Based on $40 million in subsidies allocated at random due to tiebreaks during the Rural Digital Opportunity Fund auction, I find subsidies meaningfully improved internet quality: bandwidth nearly doubled in treated regions relative to the control, and latency fell by 30%. However, effects on income in subsidized regions were null-to-negative and time spent at home during work hours rose by 10%. The evidence is most consistent with high-speed internet being a "leisure-augmenting technology" in these regions: by raising the opportunity cost of labor for treated households, broadband subsidies reduce labor supplied to the market.
+
 #### Learning-by-Doing and the Life Cycle of Innovation
 
 Joint work with Janet Stefanov and Samuel Thau.
