@@ -1,0 +1,54 @@
+// Placeholder to allow defining custom styles that override everything else.
+// (Use `_sass/minima/custom-variables.scss` to override variable defaults)
+
+// Collapsible abstracts on the Research page (research.markdown).
+.abstract-toggle {
+  margin-bottom: $spacing-unit * .5;
+}
+
+.abstract-toggle > summary {
+  display: inline-block;
+  cursor: pointer;
+  list-style: none;
+  font-size: $small-font-size;
+  line-height: 1.4;
+  color: $text-color;
+  background-color: #f6f6f6;
+  border: 1px solid $border-color-01;
+  border-radius: 4px;
+  padding: 2px 10px;
+  margin-bottom: $spacing-unit * .5;
+  user-select: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.abstract-toggle > summary::-webkit-details-marker {
+  display: none;
+}
+
+.abstract-toggle > summary::before {
+  content: "\25B8";
+  display: inline-block;
+  margin-right: 6px;
+  font-size: 0.8em;
+  color: #828282;
+  transition: transform 0.15s ease;
+}
+
+.abstract-toggle[open] > summary::before {
+  transform: rotate(90deg);
+}
+
+.abstract-toggle > summary:hover {
+  background-color: #eeeeee;
+  border-color: $border-color-02;
+}
+
+.abstract-toggle > summary:focus-visible {
+  outline: 2px solid $link-base-color;
+  outline-offset: 2px;
+}
+
+.abstract-toggle > p:last-child {
+  margin-bottom: 0;
+}
