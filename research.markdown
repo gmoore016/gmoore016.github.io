@@ -6,7 +6,7 @@ title: Research
 
 #### [Target What? The Foundations of Poverty Targeting](https://www.nber.org/papers/w35984)
 
-Rema Hanna ⓡ Emily Breza ⓡ Benjamin A. Olken ⓡ Abhijit Banerjee ⓡ Arun G. Chandrasekhar ⓡ Gideon Moore
+[Rema Hanna](https://www.hks.harvard.edu/faculty/rema-hanna) ⓡ [Emily Breza](https://sites.google.com/view/ebreza/home) ⓡ [Benjamin A. Olken](https://economics.mit.edu/people/faculty/benjamin-olken) ⓡ [Abhijit Banerjee](https://economics.mit.edu/people/faculty/abhijit-banerjee) ⓡ [Arun G. Chandrasekhar](https://economics.stanford.edu/people/arun-g-chandrasekhar) ⓡ Gideon Moore
 
 NBER Working Paper 35984, November 2026
 
@@ -19,7 +19,7 @@ Most government transfer programs aim to target the poor. Doing so implicitly as
 
 #### [The Political Content of College Courses](https://siepr.stanford.edu/publications/working-paper/political-content-college-courses)
 
-Joint work with Jacob Light and Samuel Thau.
+Joint work with [Jacob Light](https://www.jacob-light.com/) and [Samuel Thau](https://sthau.github.io/).
 
 SIEPR Working Paper 26-19, August 2026
 
@@ -35,7 +35,7 @@ We measure two dimensions of politics in college courses - the amount of politic
 
 #### [Time Travel on Professional Profiles](https://www.nber.org/papers/w35546)
 
-Joint work with Nicholas Bloom, Lisa K. Simon, and Caelan Wilkie-Rogers.
+Joint work with [Nicholas Bloom](https://nbloom.people.stanford.edu/), [Lisa K. Simon](https://sites.google.com/site/lisaksimon/home), and [Caelan Wilkie-Rogers](https://www.reveliolabs.com/author/caelan-wilkie-rogers).
 
 NBER Working Paper 35546, July 2026
 
@@ -48,7 +48,7 @@ Economists increasingly use professional profile data to reconstruct employment 
 
 #### [Medicare Home Health Fraud: How Much, Where, and Who?](https://www.nber.org/papers/w35280)
 
-Joint work with Liran Einav, Amy Finkelstein, Yunan Ji, and Neale Mahoney.
+Joint work with [Liran Einav](https://leinav.people.stanford.edu/), [Amy Finkelstein](https://economics.mit.edu/people/faculty/amy-finkelstein), [Yunan Ji](https://www.yunanji.com/), and [Neale Mahoney](https://nmahoney.people.stanford.edu/).
 
 NBER Working Paper 35280, June 2026
 
@@ -74,7 +74,7 @@ Government investment in information technology like broadband is often justifie
 
 #### Learning-by-Doing and the Life Cycle of Innovation
 
-Joint work with Janet Stefanov and Samuel Thau.
+Joint work with [Janet Stefanov](https://www.janetstefanov.com/) and [Samuel Thau](https://sthau.github.io/).
 
 <details class="abstract-toggle" markdown="1">
 <summary>Abstract</summary>
@@ -129,3 +129,18 @@ High student debt has been hypothesized to affect career choice, causing student
 student loans. I examine how variation in debt affects career choice and eventual salary of students using data from the National Longitudinal Survey of Youth 1979 Child and Young Adult Cohort of students who were of college age during the implementation of the policy. I find that student debt has no impact on salary two years after graduation; however, it does seem to shift students’ career choices, leading some to avoid careers in public service industries such as teaching and social work.
 
 </details>
+
+<script>
+  // Send an "abstract_open" event to Google Analytics when a reader opens an abstract.
+  document.querySelectorAll("details.abstract-toggle").forEach(function (d) {
+    d.addEventListener("toggle", function () {
+      if (!d.open || typeof gtag !== "function") return;
+      var h = d.previousElementSibling;
+      while (h && h.tagName !== "H4") h = h.previousElementSibling;
+      gtag("event", "abstract_open", {
+        content_type: "abstract",
+        content_id: h ? h.textContent.trim() : ""
+      });
+    });
+  });
+</script>
